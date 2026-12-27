@@ -1,0 +1,49 @@
+# Dependencies and AdonisJS build
+node_modules
+build
+tmp/*
+!tmp/.gitkeep
+
+# Secrets
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+/.agents/
+/.aws/
+/.codex/
+
+# Local documentation and plans
+*.[mM][dD]
+*.[mM][aA][rR][kK][dD][oO][wW][nN]
+!/README.md
+plans/
+.plans/
+plan.*
+*.plan.*
+/docs/*.patch
+
+# Frontend assets compiled code
+public/assets
+
+# Build tools specific
+npm-debug.log
+yarn-error.log
+
+# Editors specific
+.fleet
+.idea
+.vscode
+
+# Platform specific
+.DS_Store
+
+# Local product uploads
+storage/uploads/
+
+# Private development account messages
+storage/account-mail/
