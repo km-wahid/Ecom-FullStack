@@ -1,0 +1,98 @@
+.badge {
+  display: inline-block;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 4px 10px;
+  color: var(--status-pending-ink);
+  background: var(--status-pending-bg);
+  font-size: var(--text-caption);
+  font-weight: 700;
+}
+
+.badge[data-status='confirmed'],
+.badge[data-status='processing'] {
+  background: var(--status-confirmed-bg);
+  color: var(--status-confirmed-ink);
+}
+
+.badge[data-status='shipped'] {
+  background: var(--status-shipping-bg);
+  color: var(--status-shipping-ink);
+}
+
+.badge[data-status='delivered'] {
+  background: var(--status-delivered-bg);
+  color: var(--status-delivered-ink);
+}
+
+.badge[data-status='cancelled'],
+.badge[data-status='delivery_failed'] {
+  background: var(--status-cancelled-bg);
+  color: var(--status-cancelled-ink);
+}
+
+.timeline {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  padding-inline-start: 12px;
+  border-inline-start: 2px solid var(--line);
+}
+
+.timeline li,
+.line {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.line {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding-block: 8px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+.reference {
+  overflow-wrap: anywhere;
+}
+
+.timeline li {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--paper);
+}
+.timeline [aria-current] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.timeline li[data-stage='upcoming'] {
+  background: var(--surface);
+  color: var(--muted);
+}
+.timeline time,
+.timeline small {
+  font-size: var(--text-caption);
+}
+.reference {
+  font-size: clamp(1.125rem, 3vw, 1.65rem);
+  font-weight: 800;
+}
+.address {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-control);
+  padding: 14px;
+  background: var(--surface);
+}
+
+.continueShopping {
+  margin-inline-start: auto;
+}

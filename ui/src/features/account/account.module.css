@@ -1,0 +1,119 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: minmax(200px, 272px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.shortcuts {
+  display: grid;
+  padding: 8px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+}
+
+.shortcuts a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 8px;
+  border-radius: var(--radius-control);
+  font-size: var(--text-ui);
+  font-weight: 650;
+  transition:
+    background-color var(--motion-fast),
+    color var(--motion-fast);
+}
+
+.shortcuts a:is(:hover, :focus-visible) {
+  background: var(--accent-soft);
+  color: var(--cta-hover);
+}
+
+.shortcutIcon {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  color: var(--cta);
+  background: var(--accent-soft);
+  border-radius: var(--radius-control);
+}
+
+.settings {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.settings > section,
+.card {
+  border-color: var(--line);
+}
+
+.settings > :is(section, form) > h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.settings > section > button {
+  align-self: start;
+}
+
+.contactValue {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  overflow-wrap: anywhere;
+  font-size: var(--text-ui);
+}
+
+.contactValue strong {
+  font-weight: 650;
+}
+
+.status {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--radius-control);
+  background: var(--status-pending-bg);
+  color: var(--status-pending-ink);
+  font-size: var(--text-caption);
+}
+
+.status[data-verified='true'] {
+  background: var(--status-delivered-bg);
+  color: var(--status-delivered-ink);
+}
+
+@media (max-width: 700px) {
+  .dashboard {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .shortcuts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 4px;
+  }
+
+  .shortcuts a {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .shortcuts a > svg {
+    display: none;
+  }
+
+  .settings > section,
+  .card {
+    padding: 16px;
+  }
+}

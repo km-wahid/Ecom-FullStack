@@ -1,0 +1,293 @@
+import type { Category, Collection, Product } from "./catalog.types";
+
+export const categories: Category[] = [
+  {
+    id: "home",
+    slug: "home-living",
+    name: "Home & living",
+    description: "Small details. A little more comfort.",
+    image: "/images/lamp.webp",
+  },
+  {
+    id: "kitchen",
+    slug: "kitchen-dining",
+    name: "Kitchen & dining",
+    description: "Make time for the everyday rituals.",
+    image: "/images/mug.webp",
+  },
+  {
+    id: "everyday",
+    slug: "everyday-essentials",
+    name: "Everyday essentials",
+    description: "Useful things, thoughtfully chosen.",
+    image: "/images/tote.webp",
+  },
+  {
+    id: "tech",
+    slug: "tech-accessories",
+    name: "Tech & accessories",
+    description: "A simpler, more connected day.",
+    image: "/images/headphones.webp",
+  },
+];
+
+export const products: Product[] = [
+  {
+    id: "p-mug",
+    slug: "everyday-stoneware-mug",
+    name: "Everyday stoneware mug",
+    category: "kitchen-dining",
+    subtitle: "A slower start to your morning",
+    description:
+      "A softly rounded mug with a comfortable handle and a speckled finish. An easy companion for your morning coffee or afternoon tea.",
+    images: ["/images/mug.webp", "/images/hero.webp"],
+    requiresSelection: true,
+    isNew: true,
+    curated: true,
+    publishedAt: "2026-10-20",
+    variants: [
+      {
+        id: "mug-sand",
+        label: "Sand",
+        color: "#d8c5a9",
+        price: 65000,
+        stock: 12,
+        purchaseLimit: 6,
+      },
+      {
+        id: "mug-chalk",
+        label: "Chalk",
+        color: "#e8e3d9",
+        price: 69000,
+        stock: 5,
+        purchaseLimit: 6,
+      },
+      {
+        id: "mug-olive",
+        label: "Olive",
+        color: "#818771",
+        price: 69000,
+        stock: 0,
+        purchaseLimit: 6,
+      },
+    ],
+    details: [
+      "Speckled ceramic finish",
+      "Comfortable rounded handle",
+      "Photo shows the Sand option",
+    ],
+  },
+  {
+    id: "p-tote",
+    slug: "daily-canvas-tote",
+    name: "Daily canvas tote",
+    category: "everyday-essentials",
+    subtitle: "Take the everyday with you",
+    description:
+      "A simple, roomy canvas tote for market mornings, workday essentials and everything in between. Long handles make it easy to carry over your shoulder.",
+    images: ["/images/tote.webp"],
+    requiresSelection: false,
+    isNew: false,
+    curated: true,
+    publishedAt: "2026-09-15",
+    variants: [
+      {
+        id: "tote-natural",
+        label: "Natural",
+        color: "#dfd4be",
+        price: 89000,
+        stock: 18,
+        purchaseLimit: 6,
+      },
+    ],
+    details: [
+      "Cotton canvas",
+      "Two shoulder handles",
+      "Unlined, open-top design",
+    ],
+  },
+  {
+    id: "p-lamp",
+    slug: "mushroom-table-lamp",
+    name: "Mushroom table lamp",
+    category: "home-living",
+    subtitle: "A softer corner of your home",
+    description:
+      "A sculptural mushroom silhouette in a warm terracotta finish. A thoughtful finishing touch for a bedside table, reading corner or desk.",
+    images: ["/images/lamp.webp"],
+    requiresSelection: false,
+    isNew: true,
+    curated: true,
+    publishedAt: "2026-10-18",
+    variants: [
+      {
+        id: "lamp-clay",
+        label: "Terracotta",
+        color: "#ba7150",
+        price: 245000,
+        stock: 8,
+        purchaseLimit: 3,
+      },
+    ],
+    details: [
+      "Matte terracotta finish",
+      "Rounded dome shade",
+      "Electrical specifications to be confirmed before sale",
+    ],
+  },
+  {
+    id: "p-bottle",
+    slug: "everyday-insulated-bottle",
+    name: "Everyday insulated bottle",
+    category: "everyday-essentials",
+    subtitle: "A fresh companion for your day",
+    description:
+      "A clean, uncomplicated bottle in a muted sage finish. Easy to carry from your desk to wherever the day takes you.",
+    images: ["/images/bottle.webp"],
+    requiresSelection: false,
+    isNew: true,
+    curated: true,
+    publishedAt: "2026-10-19",
+    variants: [
+      {
+        id: "bottle-sage",
+        label: "Sage",
+        color: "#9aa58c",
+        price: 115000,
+        stock: 14,
+        purchaseLimit: 6,
+      },
+    ],
+    details: ["Stainless steel body", "Screw-top lid", "Matte sage finish"],
+  },
+  {
+    id: "p-headphones",
+    slug: "wireless-over-ear-headphones",
+    name: "Wireless over-ear headphones",
+    category: "tech-accessories",
+    subtitle: "Find a little space for yourself",
+    description:
+      "A minimal pair of over-ear headphones with soft cushioning and an understated sand finish. Designed to fit naturally into your everyday setup.",
+    images: ["/images/headphones.webp"],
+    requiresSelection: false,
+    isNew: false,
+    curated: false,
+    publishedAt: "2026-09-12",
+    variants: [
+      {
+        id: "headphones-sand",
+        label: "Sand",
+        color: "#d7c9b6",
+        price: 320000,
+        stock: 7,
+        purchaseLimit: 2,
+      },
+    ],
+    details: [
+      "Padded headband and ear cups",
+      "Sand finish",
+      "Connectivity and battery specifications to be confirmed before sale",
+    ],
+  },
+  {
+    id: "p-tray",
+    slug: "oval-bamboo-tray",
+    name: "Oval bamboo tray",
+    category: "kitchen-dining",
+    subtitle: "A place for the little things",
+    description:
+      "Warm bamboo grain and a gently raised edge make this oval tray a natural home for your coffee ritual, bedside essentials or afternoon snacks.",
+    images: ["/images/tray.webp"],
+    requiresSelection: false,
+    isNew: true,
+    curated: false,
+    publishedAt: "2026-10-16",
+    variants: [
+      {
+        id: "tray-bamboo",
+        label: "Bamboo",
+        color: "#bd945f",
+        price: 125000,
+        stock: 10,
+        purchaseLimit: 4,
+      },
+    ],
+    details: [
+      "Bamboo construction",
+      "Oval shape with raised rim",
+      "Natural grain varies between pieces",
+    ],
+  },
+  {
+    id: "p-lamp-chalk",
+    slug: "mushroom-lamp-chalk",
+    name: "Mushroom lamp · Chalk",
+    category: "home-living",
+    subtitle: "Quiet design for quieter evenings",
+    description:
+      "A future addition to our lighting collection. This sample listing is unavailable and cannot be added to the cart.",
+    images: ["/images/lamp.webp"],
+    requiresSelection: false,
+    isNew: false,
+    curated: false,
+    publishedAt: "2026-09-01",
+    variants: [
+      {
+        id: "lamp-chalk",
+        label: "Chalk",
+        color: "#eee7da",
+        price: 245000,
+        stock: 0,
+        purchaseLimit: 3,
+      },
+    ],
+    details: [
+      "Unavailable sample listing",
+      "Photography shows the Terracotta version; Chalk photography is pending",
+    ],
+  },
+  {
+    id: "p-tote-large",
+    slug: "weekend-canvas-tote",
+    name: "Weekend canvas tote",
+    category: "everyday-essentials",
+    subtitle: "A little room for the weekend",
+    description:
+      "The roomy companion to our daily tote. A sample product for longer days and lighter packing.",
+    images: ["/images/tote.webp"],
+    requiresSelection: false,
+    isNew: false,
+    curated: false,
+    publishedAt: "2026-09-10",
+    variants: [
+      {
+        id: "tote-weekend",
+        label: "Natural",
+        color: "#dfd4be",
+        price: 135000,
+        stock: 9,
+        purchaseLimit: 4,
+      },
+    ],
+    details: [
+      "Cotton canvas",
+      "Roomy open-top design",
+      "Photo shows the daily tote",
+    ],
+  },
+];
+
+export const collections: Collection[] = [
+  {
+    slug: "the-everyday-edit",
+    name: "The everyday edit",
+    description: "Good company for your daily rituals.",
+    productIds: ["p-mug", "p-tote", "p-lamp", "p-bottle"],
+  },
+  {
+    slug: "slow-mornings",
+    name: "Slow mornings",
+    description: "A few small things to start your day well.",
+    productIds: ["p-mug", "p-tray", "p-lamp"],
+  },
+];

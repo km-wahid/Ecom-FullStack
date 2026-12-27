@@ -1,0 +1,42 @@
+.article {
+  max-width: 740px;
+  padding-top: 75px;
+  padding-bottom: 45px;
+  min-height: 450px;
+}
+.article h1 {
+  font-family: var(--font-editorial);
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+.article > p:not(:first-child) {
+  font-size: var(--text-body);
+  line-height: 1.9;
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+.article > .intro {
+  font-size: var(--text-body) !important;
+  color: var(--ink) !important;
+}
+.article > a {
+  margin-top: 18px;
+}
+@media (max-width: 600px) {
+  .article {
+    padding-top: 45px;
+  }
+}
+
+.article {
+  background: var(--paper);
+  padding: clamp(18px, 4vw, 38px);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-card);
+}
+.article h1 {
+  font-weight: 800;
+}

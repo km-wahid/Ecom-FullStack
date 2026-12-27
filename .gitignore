@@ -7,6 +7,9 @@ tmp/*
 # Secrets
 .env
 .env.*
+.envrc
+.npmrc
+.git-credentials
 .dev.vars
 .dev.vars.*
 *.pem
@@ -25,7 +28,8 @@ plans/
 .plans/
 plan.*
 *.plan.*
-/docs/*.patch
+/docs/
+/ui/openapi.json
 
 # Frontend assets compiled code
 public/assets

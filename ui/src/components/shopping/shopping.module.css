@@ -1,0 +1,223 @@
+.cartLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 32px;
+  padding-top: 10px;
+}
+.cartLines > :global(.underlined-link) {
+  margin-top: 25px;
+}
+.cartLine {
+  display: flex;
+  gap: 20px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-card);
+  background: var(--paper);
+  padding: 18px;
+  margin-bottom: 16px;
+}
+.lineImage {
+  position: relative;
+  width: 110px;
+  height: 135px;
+  background: var(--surface);
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+.lineImage img {
+  object-fit: cover;
+}
+.lineImage > a {
+  position: absolute;
+  inset: 0;
+}
+.lineInfo {
+  flex: 1;
+  min-width: 0;
+  padding-top: 3px;
+}
+.lineInfo h2 {
+  font-size: var(--text-body);
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+.lineInfo > p {
+  font-size: var(--text-ui);
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.lineInfo > span {
+  font-size: var(--text-ui);
+  display: block;
+  margin-bottom: 13px;
+}
+.lineInfo > :global(.quantity) {
+  height: 48px;
+  width: 132px;
+}
+.lineInfo > :global(.quantity) button {
+  height: 44px;
+  width: 42px;
+}
+.lineEnd {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+}
+.lineEnd strong {
+  font-weight: 700;
+  font-size: var(--text-ui);
+  white-space: nowrap;
+}
+.lineEnd button {
+  min-height: var(--control-height);
+}
+.summary {
+  align-self: start;
+  padding: 30px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-card);
+  border-radius: var(--radius-card);
+  background: var(--paper);
+}
+.summary h2 {
+  font-size: 25px;
+  font-family: var(--font-editorial);
+  font-weight: 700;
+  margin: 0 0 26px;
+}
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: var(--text-ui);
+  margin-bottom: 17px;
+}
+.summaryRow > span:nth-child(2) {
+  text-align: right;
+}
+.summaryTotal {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 25px;
+  font-size: var(--text-ui);
+}
+.summaryTotal strong {
+  font-weight: 700;
+}
+.summaryNote {
+  font-size: var(--text-caption);
+  color: var(--muted);
+  line-height: 1.9;
+  margin: 17px 0 22px;
+}
+.summary > :global(.button) {
+  width: 100%;
+  margin-bottom: 10px;
+  font-size: var(--text-ui);
+}
+.secureNote {
+  text-align: center;
+  color: var(--muted);
+  font-size: var(--text-caption);
+  margin-top: 13px;
+}
+.issue {
+  font-size: var(--text-ui);
+  line-height: 1.6;
+  color: var(--danger);
+  margin-bottom: 15px;
+}
+.mini {
+  display: block;
+  padding: 0;
+}
+.mini .cartLine {
+  gap: 12px;
+  padding-block: 18px;
+}
+.mini .lineImage {
+  width: 75px;
+  height: 100px;
+}
+.mini .lineInfo h2 {
+  font-size: var(--text-ui);
+}
+.mini .lineEnd strong {
+  font-size: var(--text-ui);
+}
+.mini .lineEnd {
+  gap: 15px;
+}
+.mini .summary {
+  margin-top: 25px;
+  padding: 22px;
+}
+.mini .summary h2,
+.mini .summary > :global(.eyebrow) {
+  display: none;
+}
+.wishlistMessage {
+  padding: 15px;
+  font-size: var(--text-ui);
+  background: var(--surface);
+  margin-bottom: 25px;
+}
+@media (max-width: 950px) {
+  .cartLayout {
+    gap: 30px;
+    grid-template-columns: 1.2fr 1fr;
+  }
+  .summary {
+    padding: 24px;
+  }
+  .lineImage {
+    width: 85px;
+    height: 110px;
+  }
+  .cartLine {
+    gap: 13px;
+  }
+}
+@media (max-width: 700px) {
+  .cartLayout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .lineImage {
+    width: 80px;
+    height: 108px;
+  }
+  .cartLine {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .lineImage {
+    grid-row: span 2;
+  }
+  .lineInfo,
+  .lineEnd {
+    grid-column: 1;
+  }
+  .lineEnd {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .lineInfo h2 {
+    font-size: var(--text-body);
+  }
+  .lineEnd strong {
+    font-size: var(--text-ui);
+  }
+  .summary {
+    padding: 25px;
+  }
+  .mini {
+    display: block;
+  }
+}

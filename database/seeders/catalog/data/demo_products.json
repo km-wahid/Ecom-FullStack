@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "demo-wireless-earbuds",
+    "name": "Wireless Earbuds",
+    "category": 0,
+    "price": 249900,
+    "image": "earbuds.webp",
+    "alt": "Charcoal wireless earbuds with an open charging case",
+    "summary": "Compact wireless earbuds with a pocket charging case.",
+    "description": "Take music, podcasts, and calls with you on a commute or while working away from your desk. The compact earbuds tuck into their charging case between uses, so they stay together in a bag or pocket. Pair them with a compatible Bluetooth device before first use. Store the earbuds in the case when not in use and keep the charging contacts clean and dry."
+  },
+  {
+    "slug": "demo-usb-c-charger",
+    "name": "USB-C Charger",
+    "category": 0,
+    "price": 129900,
+    "image": "charger.webp",
+    "alt": "White USB-C wall charger with two round plug pins",
+    "summary": "A compact wall adapter with one USB-C charging port.",
+    "description": "Keep a USB-C adapter at your desk, bedside, or in your travel pouch. The single output is intended for charging one compatible device at a time. Use a suitable USB-C cable and check the device’s power requirements and the local outlet before use. Adapter only. Charging cable is not included."
+  },
+  {
+    "slug": "demo-desk-lamp",
+    "name": "Desk Lamp",
+    "category": 1,
+    "price": 189900,
+    "image": "lamp.webp",
+    "alt": "Desk lamp on a work surface",
+    "summary": "A compact desk lamp for a reading corner or work surface.",
+    "description": "Add a dedicated light source beside your notebook, keyboard, or reading chair. Its compact profile suits small desks where floor or overhead lighting leaves shadows on your work. Set the lamp on a stable surface and keep the shade unobstructed. Follow the lamp’s own power and bulb instructions when setting it up."
+  },
+  {
+    "slug": "demo-water-bottle",
+    "name": "Water Bottle",
+    "category": 1,
+    "price": 79900,
+    "image": "bottle.webp",
+    "alt": "Reusable water bottle with its lid fitted",
+    "summary": "A reusable water bottle for your daily routine.",
+    "description": "Refill this bottle before leaving home or keep it within reach at your desk. The lid keeps the opening covered between sips. Close the lid securely and store the bottle upright in your bag. Wash it before first use, rinse after each day, and leave the lid off while it dries."
+  },
+  {
+    "slug": "demo-travel-backpack",
+    "name": "Travel Backpack",
+    "category": 2,
+    "price": 299900,
+    "image": "backpack.webp",
+    "alt": "Olive travel backpack with a front zip pocket and shoulder straps",
+    "summary": "An everyday backpack with a front pocket for small essentials.",
+    "description": "Pack your belongings in the main compartment and use the front pocket for keys, cables, or travel cards you want close at hand. Adjust the shoulder straps so the bag sits comfortably against your back. The top handle makes it easy to pick up during short stops. Spot-clean with a damp cloth and let the bag air dry."
+  },
+  {
+    "slug": "demo-phone-stand",
+    "name": "Phone Stand",
+    "category": 2,
+    "price": 49900,
+    "image": "stand.webp",
+    "alt": "Silver folding phone stand with its cradle open",
+    "summary": "A folding desktop cradle for hands-free phone viewing.",
+    "description": "Keep your phone in view during video calls, while following a recipe, or when reading at your desk. Adjust the cradle to a comfortable viewing angle and fold it away when you need space. Use it on a flat surface and check that your phone and case sit securely in the cradle before letting go."
+  }
+]

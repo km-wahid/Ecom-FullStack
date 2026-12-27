@@ -1,0 +1,233 @@
+.breadcrumbs:global(.breadcrumbs) {
+  padding-top: 14px;
+}
+.heading:global(.page-heading) {
+  padding: 10px 0 16px;
+}
+.heading:global(.page-heading) h1 {
+  font-size: clamp(28px, 3.3vw, 42px);
+}
+.heading:global(.page-heading) p {
+  margin-top: 6px;
+}
+.toolbar {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding-block: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  font-size: var(--text-ui);
+}
+.count {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  color: var(--muted);
+}
+.count a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.toolbarControls {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+}
+.sort select {
+  border: 1px solid var(--border-strong);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: var(--text-ui);
+  max-width: 200px;
+  padding: 6px;
+  cursor: pointer;
+}
+.listing {
+  display: grid;
+  grid-template-columns: 208px minmax(0, 1fr);
+  gap: 22px;
+  padding-top: 14px;
+}
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 168px), 1fr));
+  gap: 16px;
+}
+.filters {
+  font-size: var(--text-ui);
+}
+.filters fieldset {
+  border: 0;
+  margin: 0 0 24px;
+  padding: 0 0 24px;
+  border-bottom: 1px solid var(--line);
+}
+.filters legend {
+  padding: 0;
+  font-size: var(--text-ui);
+  margin-bottom: 20px;
+  font-weight: 550;
+}
+.filters label {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-size: var(--text-ui);
+  margin-bottom: 15px;
+  color: var(--muted);
+}
+.filters label:has(select) {
+  display: grid;
+  gap: 6px;
+}
+.filters label select {
+  width: 100%;
+}
+.filters input[type='radio'],
+.filters input[type='checkbox'] {
+  accent-color: var(--accent);
+  margin: 0;
+  width: 14px;
+  height: 14px;
+}
+.filters :global(.button) {
+  width: 100%;
+  font-size: var(--text-ui);
+}
+.priceRange {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.priceRange label {
+  width: calc(50% - 12px);
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+  margin: 0;
+}
+.priceRange label > span {
+  font-size: var(--text-caption);
+}
+.priceRange input {
+  width: 100%;
+  padding: 10px 7px;
+  border: 1px solid var(--border-strong);
+  background: var(--paper);
+  color: var(--ink);
+  min-width: 0;
+  font-size: var(--text-ui);
+}
+.activeFilters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 20px;
+}
+.activeFilters span {
+  font-size: var(--text-caption);
+  padding: 7px 10px;
+  background: var(--surface);
+}
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 25px;
+  margin-top: 45px;
+  font-size: var(--text-ui);
+}
+.pagination > div {
+  display: flex;
+  gap: 10px;
+}
+.pagination > div a {
+  min-width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-control);
+  background: var(--paper);
+  color: var(--accent);
+  font-weight: 700;
+}
+.pagination [aria-current] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.pagination > span {
+  color: var(--muted);
+}
+.mobileFilter {
+  display: none;
+  border: 1px solid var(--border-strong);
+  background: var(--paper);
+  color: var(--accent);
+  padding: 5px 12px;
+  cursor: pointer;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-ui);
+}
+@media (max-width: 1050px) {
+  .listing {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+@media (max-width: 700px) {
+  .sidebar {
+    display: none;
+  }
+  .listing {
+    grid-template-columns: 1fr;
+    padding-top: 12px;
+  }
+  .mobileFilter {
+    display: inline-flex;
+  }
+  .sort {
+    font-size: 0;
+    gap: 0;
+  }
+  .sort select {
+    max-width: 180px;
+    font-size: var(--text-caption);
+    padding-right: 0;
+  }
+  .toolbarControls {
+    gap: 12px;
+  }
+  .count {
+    font-size: var(--text-caption);
+    gap: 10px;
+  }
+  .productGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .toolbar {
+    padding-block: 12px;
+  }
+}
+
+.pagination > div a:hover {
+  background: var(--accent);
+  color: var(--paper);
+  border-color: var(--accent);
+}
